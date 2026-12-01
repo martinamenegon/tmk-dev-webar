@@ -1,11 +1,22 @@
+/* Change these two. Background and text everywhere else follow them. */
+:root {
+  --background-color: #e8e8e8;
+  --text-color: #111;
+}
+
 body {
   margin: 0;
   height: 100vh;
   width: 100vw;
-  background-color: #e8e8e8;
+  background-color: var(--background-color);
   overflow: hidden;
-  color: #111;
+  color: var(--text-color);
   font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+button {
+  color: var(--text-color);
+  font-family: inherit;
 }
 
 .page-layout {
@@ -31,7 +42,6 @@ body {
   padding: 0;
   border: 0;
   background: transparent;
-  color: #000;
   font-size: 34px;
   font-weight: 500;
   letter-spacing: 0.02em;
@@ -47,7 +57,6 @@ body {
 }
 
 #about-toggle {
-  color: #000;
   font-size: 34px;
   font-weight: 500;
   letter-spacing: 0.02em;
@@ -67,7 +76,7 @@ body {
 .viewer-stage {
   position: fixed;
   inset: 0;
-  background: #e8e8e8;
+  background: var(--background-color);
 }
 
 model-viewer {
@@ -99,7 +108,6 @@ model-viewer::part(default-ar-button) {
   font-size: 32px;
   line-height: 1;
   letter-spacing: 0;
-  color: #000;
   writing-mode: vertical-rl;
   text-orientation: mixed;
   white-space: nowrap;
@@ -109,7 +117,6 @@ model-viewer::part(default-ar-button) {
   margin: 0;
   font-size: 18px;
   letter-spacing: 0.02em;
-  color: #000;
   writing-mode: vertical-rl;
   text-orientation: mixed;
   white-space: nowrap;
@@ -120,7 +127,7 @@ model-viewer::part(default-ar-button) {
   inset: 0;
   z-index: 8;
   display: none;
-  background: rgba(232, 232, 232, 0.94);
+  background: color-mix(in srgb, var(--background-color) 94%, transparent);
   padding: 18px;
   box-sizing: border-box;
 }
@@ -135,7 +142,7 @@ model-viewer::part(default-ar-button) {
   inset: 0;
   z-index: 9;
   display: none;
-  background: rgba(232, 232, 232, 0.94);
+  background: color-mix(in srgb, var(--background-color) 94%, transparent);
 }
 
 #qr-layer.is-visible {
@@ -173,7 +180,6 @@ model-viewer::part(default-ar-button) {
   font-family: "Helvetica Neue", Arial, sans-serif;
   font-size: 30px;
   letter-spacing: 0.01em;
-  color: #000;
 }
 
 #about-content p,
@@ -185,7 +191,6 @@ model-viewer::part(default-ar-button) {
   letter-spacing: 0.01em;
   font-weight: 400;
   text-align: justify;
-  color: #000;
 }
 
 @media (max-width: 700px) {

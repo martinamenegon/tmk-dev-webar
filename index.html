@@ -130,7 +130,7 @@
           text: window.location.href,
           width: 220,
           height: 220,
-          colorDark: "#000000",
+          colorDark: getComputedStyle(document.body).color,
           colorLight: "transparent",
           correctLevel: QRCode.CorrectLevel.M
         });
